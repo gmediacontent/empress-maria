@@ -1,1 +1,2 @@
-# empress-maria
+# Empress Maria
+Après avoir consacré sa vie à son rôle d’impératrice et d’épouse loyale, Maria est trahie par son mari et son ami le plus proche, et assiste à la mort de ses proches. Déchue de son titre et exilée, elle rencontre un homme aux cheveux rouges nommé Gunther, qui lui révèle des vérités qui remettent en question son passé. Au plus profond du désespoir, Maria retrouve la volonté de vivre, animée par un ardent désir de vengeance.
